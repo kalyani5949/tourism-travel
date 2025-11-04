@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Account</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    
+
+.account-container {
+  max-width: 1500px;
+  margin: 50px auto;
+  text-align: center;
+  margin-top: 50px;
+}
+
+h1 {
+  font-size: 35px;
+  margin-bottom: 100px;
+}
+
+.account-content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 100px;
+}
+
+/* Sidebar */
+.account-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.sidebar-btn {
+  width: 350px;
+  padding: 30px;
+  border: 1px solid #000;
+  border-radius: 12px;
+  background: #fff;
+  font-size: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 2px 3px 5px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.sidebar-btn.active {
+  background-color: #f01906;
+  color: #fff;
+  box-shadow: none;
+}
+
+.sidebar-btn:hover {
+  background-color: #f01906;
+  color: white;
+}
+
+/* Form Section */
+.account-form {
+  width: 650px;
+  text-align: left;
+  position: relative;
+}
+
+.profile-image {
+  position: absolute;
+  top: -150px;
+  right: -20px;
+}
+
+.profile-image img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  margin-bottom: 30px;
+  flex-direction: column;
+}
+
+label {
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+input {
+  padding: 25px;
+  border: 1px solid #000;
+  border-radius: 12px;
+  background-color: #f01906;
+  color: #fff;
+  font-size: 20px;
+}
+
+input::placeholder {
+  color: #ffb3b3;
+}
+
+.update-btn {
+  display: block;
+  margin-top: 25px;
+  background-color: #f01906;
+  border: none;
+  border-radius: 15px;
+  color: white;
+  font-size: 24px;
+  padding: 25px 50px;
+  cursor: pointer;
+  margin-left: 200px;
+  transition: 0.3s;
+}
+
+.update-btn:hover {
+  background-color: #c50e00;
+}
+
+/* ---------- Large Tablet (≤1200px) ---------- */
+@media (max-width: 1200px) {
+  .account-content {
+    gap: 60px;
+  }
+
+  .sidebar-btn {
+    width: 300px;
+    padding: 25px;
+    font-size: 22px;
+  }
+
+  .account-form {
+    width: 550px;
+  }
+
+  .profile-image img {
+    width: 90px;
+    height: 90px;
+  }
+
+  input {
+    padding: 20px;
+    font-size: 18px;
+  }
+
+  .update-btn {
+    font-size: 22px;
+    padding: 20px 45px;
+    margin-left: 150px;
+  }
+}
+
+/* ---------- Tablet (≤992px) ---------- */
+@media (max-width: 992px) {
+  .account-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .sidebar-btn {
+    width: 100%;
+    max-width: 350px;
+    padding: 20px;
+    font-size: 20px;
+  }
+
+  .account-form {
+    width: 100%;
+    max-width: 600px;
+  }
+
+  .profile-image {
+    position: relative;
+    top: 0;
+    right: 0;
+    margin: 0 auto 20px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .profile-image img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+
+  input {
+    padding: 18px;
+    font-size: 18px;
+  }
+
+  .update-btn {
+    margin-left: 0;
+    width: 100%;
+    max-width: 300px;
+    padding: 20px;
+    font-size: 20px;
+  }
+}
+
+/* ---------- Mobile (≤768px) ---------- */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 28px;
+    margin-bottom: 50px;
+  }
+
+  .sidebar-btn {
+    font-size: 18px;
+    padding: 18px;
+  }
+
+  input {
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  .update-btn {
+    font-size: 18px;
+    padding: 18px;
+  }
+}
+
+
+  </style>
+</head>
+<body>
+
+
+  <header class="navbar">
+  <div class="logo">
+    <img src="images/logo.png" alt="Wanderwise Logo">
+    <h1>Wanderwise</h1>
+  </div>
+
+  <div class="search-bar">
+    <input type="text" placeholder="Search Destinations">
+    <button><i class="fa-solid fa-magnifying-glass"></i></button>
+  </div>
+
+  <div class="right-icons">
+  <img src="images/user.png" alt="User" id="userIcon">
+  <i class="fa-regular fa-heart" id="wishlistIcon"></i>
+  <i class="fa-solid fa-cart-shopping" id="cartIcon"></i>
+  <i class="fa-regular fa-bell"></i>
+
+  <!-- Dropdown Menu -->
+  <div class="account-menu" id="accountMenu">
+    <h3>My Accounts</h3>
+    <a href="personal.html"><span>Personal Information</span><i class="fa-solid fa-arrow-right"></i></a>
+    <a href="booking.html"><span>My Booking</span><i class="fa-solid fa-arrow-right"></i></a>
+    <a href="password.html"><span>Password Manager</span><i class="fa-solid fa-arrow-right"></i></a>
+    <a href="logout.html"><span>Logout</span><i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+</div>
+
+</header>
+ <nav class="nav-links">
+    <a href="home.html" >Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="categories.html">Categories</a>
+    <a href="packages.html">Packages</a>
+    <a href="blogs.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+
+  <div class="account-container">
+    <h1>My Account</h1>
+    <div class="account-content">
+      <!-- Sidebar -->
+     <div class="account-sidebar">
+  <button class="sidebar-btn active" onclick="location.href='personal.html'">
+    Personal Information
+  </button>
+
+  <button class="sidebar-btn" onclick="location.href='booking.html'">
+    My Booking
+  </button>
+
+  <button class="sidebar-btn" onclick="location.href='password.html'">
+    Password Manager
+  </button>
+
+  <button class="sidebar-btn" onclick="location.href='logout.html'">
+    Logout
+  </button>
+</div>
+
+      <!-- Main Form Section -->
+      <div class="account-form">
+        <div class="profile-image">
+          <img src="https://images.unsplash.com/photo-1603415526960-f7e0328c63b1?auto=format&fit=crop&w=150&q=80" alt="Profile">
+        </div>
+
+        <form>
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" placeholder="">
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>E-mail</label>
+            <input type="email" placeholder="Enter your e-mail">
+          </div>
+
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="text">
+          </div>
+
+          <div class="form-group">
+            <label>Gender</label>
+            <input type="text">
+          </div>
+
+          <button type="submit" class="update-btn">Update Change</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-section brand">
+      <img src="images/logo.png" alt="Wanderwise Logo">
+      <h3>Wanderwise</h3>
+    </div>
+
+    <div class="footer-section">
+      <h4>About Us</h4>
+      <ul>
+        <li><a href="#">Who We Are</a></li>
+        <li><a href="#">Our Mission</a></li>
+        <li><a href="#">How It Works</a></li>
+        <li><a href="#">Success</a></li>
+        <li><a href="#">Vacations</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Browse</a></li>
+        <li><a href="#">Packages</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Support</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#">Adventure</a></li>
+        <li><a href="#">Beach</a></li>
+        <li><a href="#">City Tours</a></li>
+        <li><a href="#">Family</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section contact">
+      <h4>Contact & Social</h4>
+      <p>123 Saik Street, Chennai, TN</p>
+      <p>+91-7867980-688</p>
+      <p>Wan@wanderwisetravel.com</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-google"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- Image now part of layout (aligned to the right within same row) -->
+    <div class="footer-section footer-image">
+      <img src="images/footer.png" alt="Travel Scene">
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 wanderwisevacation. All rights reserved.</p>
+    <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+  </div>
+</footer>
+
+
+  <script>
+  // Toggle dropdown on user icon click
+  const userIcon = document.getElementById('userIcon');
+  const accountMenu = document.getElementById('accountMenu');
+
+  userIcon.addEventListener('click', () => {
+    accountMenu.classList.toggle('active');
+  });
+
+  // Wishlist and Cart redirection
+  document.getElementById('wishlistIcon').addEventListener('click', () => {
+    window.location.href = 'wishlist.html';
+  });
+
+  document.getElementById('cartIcon').addEventListener('click', () => {
+    window.location.href = 'cart.html';
+  });
+
+  // Close dropdown when clicking outside
+  window.addEventListener('click', (e) => {
+    if (!userIcon.contains(e.target) && !accountMenu.contains(e.target)) {
+      accountMenu.classList.remove('active');
+    }
+  });
+</script>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

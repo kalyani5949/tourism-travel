@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tourism</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+
+/* Contact Section Layout */
+.contact-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  padding: 0;
+  margin-bottom: 50px;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 1500px;
+}
+
+/* Left Side - Form */
+.contact-form {
+  background: #f82608;
+  flex: 1;
+  padding: 50px;
+    font-size: 1.5rem;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-form form {
+  width: 100%;
+}
+
+.input-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.input-group.full {
+  width: 100%;
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 6px;
+    font-size: 1.5rem;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #999;
+    font-size: 1.5rem;
+}
+
+textarea {
+  resize: none;
+}
+
+.submit-btn {
+  background: #fff;
+  color: #f82608;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 25px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #ff4b2b;
+  color: #fff;
+}
+
+/* Right Side - Image */
+.contact-image {
+  flex: 1;
+  background: #000;
+}
+
+.contact-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .contact-container {
+    flex-direction: column;
+  }
+
+  .contact-form, .contact-image {
+    flex: none;
+    width: 100%;
+  }
+
+  .contact-form {
+    padding: 30px 20px;
+  }
+}
+
+
+  </style>
+</head>
+<body>
+
+ 
+  <header class="navbar">
+  <div class="logo">
+    <img src="images/logo.png" alt="Wanderwise Logo">
+    <h1>Wanderwise</h1>
+  </div>
+
+  <div class="search-bar">
+    <input type="text" placeholder="Search Destinations">
+    <button><i class="fa-solid fa-magnifying-glass"></i></button>
+  </div>
+
+  <div class="right-icons">
+  <img src="images/user.png" alt="User" id="userIcon">
+  <i class="fa-regular fa-heart" id="wishlistIcon"></i>
+  <i class="fa-solid fa-cart-shopping" id="cartIcon"></i>
+  <i class="fa-regular fa-bell"></i>
+
+  <!-- Dropdown Menu -->
+  <div class="account-menu" id="accountMenu">
+    <h3>My Accounts</h3>
+    <a href="personal.html"><span>Personal Information</span><i class="fa-solid fa-arrow-right"></i></a>
+    <a href="booking.html"><span>My Booking</span><i class="fa-solid fa-arrow-right"></i></a>
+    <a href="password.html"><span>Password Manager</span><i class="fa-solid fa-arrow-right"></i></a>
+    <a href="logout.html"><span>Logout</span><i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+</div>
+
+</header>
+ <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="categories.html">Categories</a>
+    <a href="packages.html">Packages</a>
+    <a href="blogs.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+
+  <section class="contact-section">
+  <div class="contact-container">
+    <!-- Left side form -->
+    <div class="contact-form">
+      <form>
+        <div class="input-row">
+          <div class="input-group">
+            <label for="fname">First Name*</label>
+            <input type="text" id="fname" placeholder="Ex.john" required>
+          </div>
+          <div class="input-group">
+            <label for="lname">Last Name*</label>
+            <input type="text" id="lname" placeholder="Ex.Doe" required>
+          </div>
+        </div>
+
+        <div class="input-row">
+          <div class="input-group">
+            <label for="email">E-mail*</label>
+            <input type="email" id="email" placeholder="example@gmail.com" required>
+          </div>
+          <div class="input-group">
+            <label for="phone">Phone*</label>
+            <input type="tel" id="phone" placeholder="enter phone num" required>
+          </div>
+        </div>
+
+        <div class="input-group full">
+          <label for="subject">Subject*</label>
+          <input type="text" id="subject" placeholder="Enter here" required>
+        </div>
+
+        <div class="input-group full">
+          <label for="message">Your Message*</label>
+          <textarea id="message" rows="5" placeholder="Enter here" required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </div>
+
+ 
+    <div class="contact-image">
+      <img src="images/contact (2).png" alt="Customer Support">
+    </div>
+  </div>
+</section>
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-section brand">
+      <img src="images/logo.png" alt="Wanderwise Logo">
+      <h3>Wanderwise</h3>
+    </div>
+
+    <div class="footer-section">
+      <h4>About Us</h4>
+      <ul>
+        <li><a href="#">Who We Are</a></li>
+        <li><a href="#">Our Mission</a></li>
+        <li><a href="#">How It Works</a></li>
+        <li><a href="#">Success</a></li>
+        <li><a href="#">Vacations</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Browse</a></li>
+        <li><a href="#">Packages</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Support</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#">Adventure</a></li>
+        <li><a href="#">Beach</a></li>
+        <li><a href="#">City Tours</a></li>
+        <li><a href="#">Family</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section contact">
+      <h4>Contact & Social</h4>
+      <p>123 Saik Street, Chennai, TN</p>
+      <p>+91-7867980-688</p>
+      <p>Wan@wanderwisetravel.com</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-google"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- Image now part of layout (aligned to the right within same row) -->
+    <div class="footer-section footer-image">
+      <img src="images/footer.png" alt="Travel Scene">
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 wanderwisevacation. All rights reserved.</p>
+    <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+  </div>
+</footer>
+
+
+
+</body>
+</html>

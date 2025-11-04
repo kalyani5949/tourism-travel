@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Wanderwise</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Open Sans', sans-serif;
+    }
+
+   
+    .contact-banner {
+      position: relative;
+      width: 100%;
+      height: 350px;
+      background: url('images/contact.png') no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding-left: 60px;
+    }
+
+    .contact-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    .banner-content {
+      position: relative;
+      z-index: 1;
+      color: #000;
+    }
+
+    .banner-content h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .banner-content h2 {
+      font-size: 1.8rem;
+      font-weight: 500;
+    }
+
+    /* --- Description --- */
+    .contact-description {
+      text-align: left;
+      font-size: 1.1rem;
+      line-height: 1.7;
+      margin: 40px auto;
+      max-width: 1500px;
+      padding: 0 20px;
+    }
+
+    /* --- Contact Info Section --- */
+    .contact-info {
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      padding: 40px 60px;
+      text-align: center;
+      gap: 20px;
+    }
+
+    .contact-item {
+      flex: 1 1 250px;
+    }
+
+    .contact-item h3 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .contact-item p {
+      font-size: 1.05rem;
+      color: #111;
+    }
+
+    /* --- Get In Touch Section --- */
+    .get-in-touch {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 40px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      gap: 10px;
+    }
+
+    .get-in-touch i {
+      font-size: 1.4rem;
+    }
+
+@media (max-width: 1200px) {
+  .contact-banner {
+    height: 300px;
+    padding-left: 40px;
+  }
+
+  .banner-content h1 {
+    font-size: 2rem;
+  }
+
+  .banner-content h2 {
+    font-size: 1.6rem;
+  }
+
+  .contact-description {
+    max-width: 1100px;
+    font-size: 1rem;
+  }
+
+  .contact-info {
+    padding: 30px 40px;
+    gap: 25px;
+  }
+
+  .contact-item h3 {
+    font-size: 1.2rem;
+  }
+
+  .contact-item p {
+    font-size: 1rem;
+  }
+}
+
+/* ---------- Tablet (≤ 992px) ---------- */
+@media (max-width: 992px) {
+  .contact-banner {
+    height: 280px;
+    padding-left: 30px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .banner-content h1 {
+    font-size: 1.9rem;
+  }
+
+  .banner-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .contact-description {
+    font-size: 1rem;
+    max-width: 900px;
+    line-height: 1.6;
+    padding: 0 30px;
+  }
+
+  .contact-info {
+    flex-direction: row;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+    gap: 30px;
+  }
+
+  .contact-item {
+    flex: 1 1 45%;
+  }
+
+  .contact-item h3 {
+    font-size: 1.15rem;
+  }
+
+  .contact-item p {
+    font-size: 0.95rem;
+  }
+
+  .get-in-touch {
+    flex-direction: row;
+    font-size: 1.2rem;
+  }
+
+  .get-in-touch i {
+    font-size: 1.3rem;
+  }
+}
+
+/* ---------- Mobile (≤ 768px) ---------- */
+@media (max-width: 768px) {
+  .contact-banner {
+    height: 250px;
+    padding: 0 20px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .banner-content h1 {
+    font-size: 1.7rem;
+  }
+
+  .banner-content h2 {
+    font-size: 1.3rem;
+  }
+
+  .contact-description {
+    font-size: 0.95rem;
+    padding: 0 20px;
+    margin: 30px auto;
+  }
+
+  .contact-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+  }
+
+  .contact-item {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .contact-item h3 {
+    font-size: 1.1rem;
+  }
+
+  .contact-item p {
+    font-size: 0.9rem;
+  }
+
+  .get-in-touch {
+    flex-direction: column;
+    gap: 8px;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+  }
+
+  .get-in-touch i {
+    font-size: 1.2rem;
+  }
+}
+
+    
+  </style>
+</head>
+<body>
+
+    
+  <header class="navbar">
+  <div class="logo">
+    <img src="images/logo.png" alt="Wanderwise Logo">
+    <h1>Wanderwise</h1>
+  </div>
+
+  <div class="search-bar">
+    <input type="text" placeholder="Search Destinations">
+    <button><i class="fa-solid fa-magnifying-glass"></i></button>
+  </div>
+
+ <div class="right-icons">
+  <img src="images/user.png" alt="User" id="userIcon">
+  <i class="fa-regular fa-heart" id="wishlistIcon"></i>
+  <i class="fa-solid fa-cart-shopping" id="cartIcon"></i>
+  <i class="fa-regular fa-bell"></i>
+
+  <!-- Dropdown Menu -->
+ <div class="account-menu" id="accountMenu">
+    <h3>My Accounts</h3>
+    <a href="personal.html"><span>Personal Information</span><i class="fa-solid fa-arrow-right"></i></a>
+    <a href="booking.html"><span>My Booking</span><i class="fa-solid fa-arrow-right"></i></a>
+    <a href="password.html"><span>Password Manager</span><i class="fa-solid fa-arrow-right"></i></a>
+    <a href="logout.html"><span>Logout</span><i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+</div>
+</header>
+ <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="categories.html">Categories</a>
+    <a href="packages.html">Packages</a>
+    <a href="blogs.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+
+  <!-- Banner Section -->
+  <section class="contact-banner">
+    <div class="banner-content">
+      <h1>We’d Love to Help</h1>
+      <h2>You Plan Your Next Journey</h2>
+    </div>
+  </section>
+
+  <!-- Description -->
+  <div class="contact-description">
+    Have a question, need help choosing the perfect package, or just want to chat about your dream destination?
+    Our travel experts are here for you every step of the way. Whether it’s a quick weekend escape or a month-long adventure,
+    we’re just a message away.
+  </div>
+
+
+
+  <section class="contact-info">
+     <div class="get-in-touch">
+    <span>Get In Touch</span> <i>➜</i>
+  </div>
+    <div class="contact-item">
+      <h3>Address:</h3>
+      <p>123 Wander Street, Travel City, TX 54321</p>
+    </div>
+
+    <div class="contact-item">
+      <h3>Phone:</h3>
+      <p>+1 234 567 890</p>
+    </div>
+
+    <div class="contact-item">
+      <h3>Email:</h3>
+      <p>support@wanderwise.com</p>
+    </div>
+  </section>
+
+ 
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-section brand">
+      <img src="images/logo.png" alt="Wanderwise Logo">
+      <h3>Wanderwise</h3>
+    </div>
+
+    <div class="footer-section">
+      <h4>About Us</h4>
+      <ul>
+        <li><a href="#">Who We Are</a></li>
+        <li><a href="#">Our Mission</a></li>
+        <li><a href="#">How It Works</a></li>
+        <li><a href="#">Success</a></li>
+        <li><a href="#">Vacations</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Browse</a></li>
+        <li><a href="#">Packages</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Support</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#">Adventure</a></li>
+        <li><a href="#">Beach</a></li>
+        <li><a href="#">City Tours</a></li>
+        <li><a href="#">Family</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section contact">
+      <h4>Contact & Social</h4>
+      <p>123 Saik Street, Chennai, TN</p>
+      <p>+91-7867980-688</p>
+      <p>Wan@wanderwisetravel.com</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-google"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- Image now part of layout (aligned to the right within same row) -->
+    <div class="footer-section footer-image">
+      <img src="images/footer.png" alt="Travel Scene">
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 wanderwisevacation. All rights reserved.</p>
+    <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+  </div>
+</footer>
+
+  <script>
+  // Toggle dropdown on user icon click
+  const userIcon = document.getElementById('userIcon');
+  const accountMenu = document.getElementById('accountMenu');
+
+  userIcon.addEventListener('click', () => {
+    accountMenu.classList.toggle('active');
+  });
+
+  // Wishlist and Cart redirection
+  document.getElementById('wishlistIcon').addEventListener('click', () => {
+    window.location.href = 'wishlist.html';
+  });
+
+  document.getElementById('cartIcon').addEventListener('click', () => {
+    window.location.href = 'cart.html';
+  });
+
+  // Close dropdown when clicking outside
+  window.addEventListener('click', (e) => {
+    if (!userIcon.contains(e.target) && !accountMenu.contains(e.target)) {
+      accountMenu.classList.remove('active');
+    }
+  });
+</script>
+
+
+<script src="script.js"></script>
+</body>
+</html>

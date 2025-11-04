@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Blog | Wanderwise</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: 'Open Sans', sans-serif;
+    }
+
+    /* Blog Container */
+    .blog-container {
+      display: flex;
+      flex-direction: column;
+      gap: 50px;
+      max-width: 1700px;
+      margin: 0 auto;
+      margin-bottom: 50px;
+      margin-top: 100px;
+    }
+
+    /* Blog Card */
+    .blog-card {
+      display: flex;
+      gap: 100px;
+      align-items: flex-start;
+    }
+
+    .blog-card img {
+      width: 50%;
+      height: 400px;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .blog-content {
+      flex: 1;
+    }
+
+    .blog-content h2 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+      color: #000;
+      line-height: 1.4;
+    }
+
+    .blog-meta {
+      font-size: 1.5rem;
+  color:black;
+      margin-bottom: 15px;
+    }
+
+    .blog-content p {
+      font-size: 1.5rem;
+      color:black;
+      line-height: 1.6;
+    }
+
+    /* Hover Effect */
+    .blog-card:hover h2 {
+      color: #f82608;
+      transition: 0.3s;
+    }
+
+@media (max-width: 992px) {
+  .blog-container {
+    gap: 40px;
+    padding: 0 30px;
+    margin-top: 80px;
+  }
+
+  .blog-card {
+    gap: 50px;
+    align-items: center;
+  }
+
+  .blog-card img {
+    width: 45%;
+    height: 350px;
+  }
+
+  .blog-content h2 {
+    font-size: 2rem;
+  }
+
+  .blog-meta {
+    font-size: 1.3rem;
+  }
+
+  .blog-content p {
+    font-size: 1.3rem;
+  }
+}
+
+/* ---------- Mobile (≤ 768px) ---------- */
+@media (max-width: 768px) {
+  .blog-container {
+    gap: 35px;
+    padding: 0 20px;
+    margin-top: 60px;
+  }
+
+  .blog-card {
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+  }
+
+  .blog-card img {
+    width: 100%;
+    height: 300px;
+  }
+
+  .blog-content {
+    width: 100%;
+  }
+
+  .blog-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .blog-meta {
+    font-size: 1.2rem;
+  }
+
+  .blog-content p {
+    font-size: 1.2rem;
+  }
+}
+
+
+
+
+  </style>
+</head>
+<body>
+
+   
+  <header class="navbar">
+  <div class="logo">
+    <img src="images/logo.png" alt="Wanderwise Logo">
+    <h1>Wanderwise</h1>
+  </div>
+
+  <div class="search-bar">
+    <input type="text" placeholder="Search Destinations">
+    <button><i class="fa-solid fa-magnifying-glass"></i></button>
+  </div>
+
+  <div class="right-icons">
+  <img src="images/user.png" alt="User" id="userIcon">
+  <i class="fa-regular fa-heart" id="wishlistIcon"></i>
+  <i class="fa-solid fa-cart-shopping" id="cartIcon"></i>
+  <i class="fa-regular fa-bell"></i>
+
+  <!-- Dropdown Menu -->
+ <div class="account-menu" id="accountMenu">
+    <h3>My Accounts</h3>
+    <a href="personal.html"><span>Personal Information</span><i class="fa-solid fa-arrow-right"></i></a>
+    <a href="booking.html"><span>My Booking</span><i class="fa-solid fa-arrow-right"></i></a>
+    <a href="password.html"><span>Password Manager</span><i class="fa-solid fa-arrow-right"></i></a>
+    <a href="logout.html"><span>Logout</span><i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+</div>
+</header>
+ <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="categories.html">Categories</a>
+    <a href="packages.html">Packages</a>
+    <a href="blogs.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+
+
+ 
+
+  <section class="blog-container">
+
+    <article class="blog-card">
+      <img src="images/blog1.png" alt="Himalayas Adventure">
+      <div class="blog-content">
+        <h2>Chasing Thrills: My Adventure Escape in the Himalayas</h2>
+        <div class="blog-meta">By Sofia Mendes | August 3, 2025</div>
+        <p>There’s something transformative about leaving comfort behind and venturing into the unknown. My recent journey to the Himalayas was nothing short of life-changing — a raw, adrenaline-filled adventure that pushed me beyond my limits and rewarded me with breathtaking beauty.</p>
+      </div>
+    </article>
+
+    <article class="blog-card">
+      <img src="images/blog2.png" alt="Family Getaway to Bali">
+      <div class="blog-content">
+        <h2>Our Magical Family Getaway to Bali</h2>
+        <div class="blog-meta">By Priya Sharma | August 3, 2025</div>
+        <p>Planning a trip that keeps both kids and parents happy can be tricky — but our recent family holiday in Bali was the perfect balance of fun, culture, and relaxation. From scenic beaches to interactive adventures, every moment felt like a treasured memory in the making.</p>
+      </div>
+    </article>
+
+    <article class="blog-card">
+      <img src="images/blog3.png" alt="Adventure in New Zealand">
+      <div class="blog-content">
+        <h2>Into the Wild: My Adventure-Packed Journey Through New Zealand</h2>
+        <div class="blog-meta">By Alex Carter | August 3, 2025</div>
+        <p>If adventure has a name, it’s New Zealand. From towering peaks to untamed rivers, this country isn't just a destination — it’s a giant playground for thrill-seekers. What began as a short getaway quickly turned into the most exhilarating week of my life.</p>
+      </div>
+    </article>
+
+    <article class="blog-card">
+      <img src="images/blog4.png" alt="Romantic Escape to Paris">
+      <div class="blog-content">
+        <h2>Sunsets & Strolls: Our Romantic Escape to Paris</h2>
+        <div class="blog-meta">By Aanya & Rahul | August 3, 2025</div>
+        <p>We’ve always dreamed of Paris — a city synonymous with love. This year, we made that dream a reality. From moonlit walks along the Seine to rooftop dinners under twinkling lights, our Paris getaway gave us more than memories — it deepened our bond.</p>
+      </div>
+    </article>
+
+  </section>
+
+
+  
+ 
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-section brand">
+      <img src="images/logo.png" alt="Wanderwise Logo">
+      <h3>Wanderwise</h3>
+    </div>
+
+    <div class="footer-section">
+      <h4>About Us</h4>
+      <ul>
+        <li><a href="#">Who We Are</a></li>
+        <li><a href="#">Our Mission</a></li>
+        <li><a href="#">How It Works</a></li>
+        <li><a href="#">Success</a></li>
+        <li><a href="#">Vacations</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Browse</a></li>
+        <li><a href="#">Packages</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Support</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#">Adventure</a></li>
+        <li><a href="#">Beach</a></li>
+        <li><a href="#">City Tours</a></li>
+        <li><a href="#">Family</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section contact">
+      <h4>Contact & Social</h4>
+      <p>123 Saik Street, Chennai, TN</p>
+      <p>+91-7867980-688</p>
+      <p>Wan@wanderwisetravel.com</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-google"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- Image now part of layout (aligned to the right within same row) -->
+    <div class="footer-section footer-image">
+      <img src="images/footer.png" alt="Travel Scene">
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 wanderwisevacation. All rights reserved.</p>
+    <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+  </div>
+</footer>
+
+<script>
+  // Toggle dropdown on user icon click
+  const userIcon = document.getElementById('userIcon');
+  const accountMenu = document.getElementById('accountMenu');
+
+  userIcon.addEventListener('click', () => {
+    accountMenu.classList.toggle('active');
+  });
+
+  // Wishlist and Cart redirection
+  document.getElementById('wishlistIcon').addEventListener('click', () => {
+    window.location.href = 'wishlist.html';
+  });
+
+  document.getElementById('cartIcon').addEventListener('click', () => {
+    window.location.href = 'cart.html';
+  });
+
+  // Close dropdown when clicking outside
+  window.addEventListener('click', (e) => {
+    if (!userIcon.contains(e.target) && !accountMenu.contains(e.target)) {
+      accountMenu.classList.remove('active');
+    }
+  });
+</script>
+
+  <script src="script.js"></script>
+</body>
+</html>
